@@ -1,0 +1,41 @@
+appId: io.github.zhangqi.antigravity-deck
+productName: Antigravity Deck
+copyright: Copyright © 2026 Antigravity Deck Contributors
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+asar: true
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Antigravity Deck
+  artifactName: "Antigravity-Deck-Setup-${version}-${arch}.${ext}"
+portable:
+  artifactName: "Antigravity-Deck-Portable-${version}-${arch}.${ext}"
+mac:
+  icon: build/icon.png
+  category: public.app-category.developer-tools
+  target:
+    - dmg
+linux:
+  icon: build/icon.png
+  category: Development
+  target:
+    - AppImage

@@ -1,0 +1,108 @@
+/* ==========================================================================
+   Antigravity Deck — Swiss Precision Telemetry Design Tokens
+   Light (Warm Alabaster) & Dark (Obsidian Slate) with Teal / Sky / Amber
+   ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Surface hierarchy */
+  --bg-app: #f3f5f7;
+  --bg-sidebar: #eaeef2;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f8fafc;
+  --bg-subtle: #f1f4f8;
+  --bg-inset: #e8edf3;
+  --bg-overlay: rgba(15, 23, 42, 0.36);
+
+  /* Hairline borders */
+  --border-subtle: #dde3ea;
+  --border-strong: #c8d2de;
+  --border-focus: #0d9488;
+
+  /* Typography ink */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  /* Functional accents (Teal & Sky — zero purple clichés) */
+  --accent-primary: #0d9488;
+  --accent-primary-hover: #0f766e;
+  --accent-primary-soft: rgba(13, 148, 136, 0.1);
+  --accent-sky: #0284c7;
+  --accent-sky-soft: rgba(2, 132, 199, 0.1);
+
+  /* Quota health semantics */
+  --health-ok: #059669;
+  --health-ok-soft: rgba(5, 150, 105, 0.11);
+  --health-warn: #d97706;
+  --health-warn-soft: rgba(217, 119, 6, 0.12);
+  --health-crit: #dc2626;
+  --health-crit-soft: rgba(220, 38, 38, 0.11);
+
+  /* Elevation shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.1), 0 2px 6px rgba(15, 23, 42, 0.05);
+  --shadow-drawer: -12px 0 36px rgba(15, 23, 42, 0.12);
+
+  /* Radii & layout */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --sidebar-width: 224px;
+  --titlebar-height: 38px;
+
+  /* Fonts */
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC',
+    -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surface hierarchy */
+  --bg-app: #0d1117;
+  --bg-sidebar: #11161f;
+  --bg-surface: #161c26;
+  --bg-surface-hover: #1c2432;
+  --bg-subtle: #131922;
+  --bg-inset: #0b0f15;
+  --bg-overlay: rgba(2, 6, 12, 0.65);
+
+  /* Hairline borders */
+  --border-subtle: #242e3d;
+  --border-strong: #324054;
+  --border-focus: #14b8a6;
+
+  /* Typography ink */
+  --text-primary: #e6edf3;
+  --text-secondary: #9aa7b8;
+  --text-muted: #768497;
+  --text-inverse: #071216;
+
+  /* Functional accents */
+  --accent-primary: #14b8a6;
+  --accent-primary-hover: #2dd4bf;
+  --accent-primary-soft: rgba(20, 184, 166, 0.14);
+  --accent-sky: #38bdf8;
+  --accent-sky-soft: rgba(56, 189, 248, 0.13);
+
+  /* Quota health semantics */
+  --health-ok: #10b981;
+  --health-ok-soft: rgba(16, 185, 129, 0.15);
+  --health-warn: #f59e0b;
+  --health-warn-soft: rgba(245, 158, 11, 0.16);
+  --health-crit: #f43f5e;
+  --health-crit-soft: rgba(244, 63, 94, 0.16);
+
+  /* Elevation shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --shadow-drawer: -14px 0 40px rgba(0, 0, 0, 0.52);
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#0B0F17"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bg)"/>
+  <rect x="30" y="30" width="452" height="452" rx="106" fill="none" stroke="#263143" stroke-width="4"/>
+  <!-- Outer telemetry arc -->
+  <circle cx="256" cy="256" r="154" fill="none" stroke="#1E293B" stroke-width="26"/>
+  <path d="M 256 102 A 154 154 0 1 1 118 324" fill="none" stroke="url(#ring)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Inner anti-gravity chevron / deck emblem -->
+  <path d="M 256 168 L 326 310 L 288 310 L 256 242 L 224 310 L 186 310 Z" fill="url(#core)"/>
+  <circle cx="256" cy="322" r="18" fill="#14B8A6"/>
+  <!-- Orbit satellite indicator -->
+  <circle cx="118" cy="324" r="20" fill="#F59E0B"/>
+</svg>
