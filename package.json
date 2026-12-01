@@ -16,9 +16,9 @@
     "typecheck": "tsc --noEmit && tsc -p tsconfig.electron.json --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "pack:win": "npm run build && electron-builder --win --x64",
-    "pack:win:portable": "npm run build && electron-builder --win portable --x64",
-    "pack:dir": "npm run build && electron-builder --dir"
+    "pack:win": "npm run build && electron-builder --win --x64 --publish never",
+    "pack:win:portable": "npm run build && electron-builder --win portable --x64 --publish never",
+    "pack:dir": "npm run build && electron-builder --dir --publish never"
   },
   "dependencies": {
     "react": "^19.0.0",
